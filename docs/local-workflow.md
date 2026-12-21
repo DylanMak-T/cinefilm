@@ -2,14 +2,12 @@
 
 # Cinefilm · Local production
 
-[English](#user-content-cinefilm-en)　·　[简体中文](#user-content-cinefilm-zh)
+<details>
+<summary><strong>English ⇄ 简体中文</strong></summary>
 
-<details name="cinefilm-language">
-<summary><strong>简体中文</strong>　·　从新建工程到复拍</summary>
+<div align="center">
 
-<div id="cinefilm-zh" align="center">
-
-[English](#user-content-cinefilm-en)　·　**简体中文**
+**从新建工程到复拍**
 
 [新建工程](#新建工程) · [准备素材](#给第一条镜头准备素材) · [预览与输出](#预览与输出) · [比较与恢复](#比较与恢复) · [声音](#多镜头与声音) · [排查问题](#排查问题)
 
@@ -169,14 +167,15 @@ python3 delivery.py review cut-final-01
 | 画面边缘漏底 | 扩充底板或缩短镜头位移，检查首尾帧。提高采样无法补齐缺失的画面 |
 | 版本恢复报素材变化 | 找回对应版本的原图，核对路径和指纹，保留当前文件的独立副本 |
 
+---
+
+**English**
+
 </details>
 
-<details name="cinefilm-language" open>
-<summary><strong>English</strong>　·　From first setup to a reshoot</summary>
+<div align="center">
 
-<div id="cinefilm-en" align="center">
-
-**English**　·　[简体中文](#user-content-cinefilm-zh)
+**From first setup to a reshoot**
 
 [Setup](#create-a-project) · [Artwork](#prepare-the-first-shot) · [Export](#preview-and-export) · [Restore](#compare-and-restore) · [Sound](#editing-and-sound) · [Troubleshooting](#troubleshooting)
 
@@ -337,7 +336,5 @@ Run `python3 delivery.py sound final-01` for one shot or `python3 delivery.py so
 | FFmpeg cannot find `libx264` | Run `ffmpeg -hide_banner -encoders \| grep -w libx264`. Check which FFmpeg installation your shell resolves |
 | Gaps at the edges | Extend the background or shorten the camera move. Inspect the first and last frames |
 | Asset mismatch during restore | Locate the original image for that take and verify its path and checksum. Keep your current version separately |
-
-</details>
 
 <!-- Edit local-workflow.md and copy it to local-workflow.en.md to keep both URLs in sync. -->

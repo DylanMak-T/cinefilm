@@ -2,8 +2,6 @@
 
 # Cinefilm · A short film from one sentence
 
-[English](#user-content-cinefilm-en)　·　[简体中文](#user-content-cinefilm-zh)
-
 [![Codex Skill](https://img.shields.io/badge/Codex-Skill-72A822?style=plastic)](SKILL.md "Read the skill instructions (Chinese)")
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-007EC6?style=plastic)](https://www.python.org/downloads/macos/ "Get Python for macOS")
 [![C++20](https://img.shields.io/badge/C%2B%2B-20-1B76AB?style=plastic)](assets/starter/src/ "Browse the C++ renderer")
@@ -16,12 +14,12 @@ https://github.com/user-attachments/assets/6b4e2e09-4232-4b09-83b5-6705cc2fe178
 
 </div>
 
-<details name="cinefilm-language">
-<summary><strong>简体中文</strong>　·　一句话电影短片</summary>
+<details>
+<summary><strong>English ⇄ 简体中文</strong></summary>
 
-<div id="cinefilm-zh" align="center">
+<div align="center">
 
-[English](#user-content-cinefilm-en)　·　**简体中文**
+**一句话电影短片**
 
 **给 Codex 一句场景描述，得到一支短片和一份能改机位、调光、重新渲染的工程。**
 
@@ -131,7 +129,7 @@ $cinefilm 继续 films/灯塔 这个工程。保留上一版机位和素材，�
 - **审片**　对比第 65 帧和第 80 帧，近柱、灯室、远礁分别向左移动约 88、8、3 像素。可以从成片里量到近快远慢的视差。
 - **耗时**　Apple M1 Pro 上，7 次预览的渲染与编码合计约 27.8 秒，正式版单次为 **11.183 秒**。生图、写代码、编译和审片时间另计。
 
-[看完整拆解、点灯连续帧和可加载的分镜计划 →](examples/after-the-squall/README.md#user-content-cinefilm-zh)
+[看完整拆解、点灯连续帧和可加载的分镜计划 →](examples/after-the-squall/README.md#把一句话变成镜头)
 
 ## 工作原理
 
@@ -184,7 +182,7 @@ python3 film.py final
 | 比较或取回旧版 | [复拍命令与素材校验](docs/local-workflow.md#比较与恢复) |
 | 合片与环境音 | [多镜头与声音](docs/local-workflow.md#多镜头与声音) |
 
-[从空目录建工程、配置图层到导出成片 →](docs/local-workflow.md#user-content-cinefilm-zh)　·　[完整参数说明 →](references/render.md)
+[从空目录建工程、配置图层到导出成片 →](docs/local-workflow.md#新建工程)　·　[完整参数说明 →](references/render.md)
 
 ## 常见问题
 
@@ -212,14 +210,13 @@ python3 film.py final
 
 按上文安装且未改动本地技能时，执行 `git -C "$HOME/.agents/skills/cinefilm" pull --ff-only`。已建影片拥有独立的源码和配置，更新 Skill 不会改写已拍的片子。
 
+---
+
+**English**
+
 </details>
 
-<details name="cinefilm-language" open>
-<summary><strong>English</strong>　·　Getting started with Cinefilm</summary>
-
-<div id="cinefilm-en" align="center">
-
-**English**　·　[简体中文](#user-content-cinefilm-zh)
+<div align="center">
 
 **Describe a scene to Codex. Get a short film and a project you can relight, reframe, and render again.**
 
@@ -414,7 +411,5 @@ The project stores configuration, prompts, source code, asset checksums, and rev
 **How do I update?**
 
 If you followed the personal installation above and have no local edits, run `git -C "$HOME/.agents/skills/cinefilm" pull --ff-only`. Existing films keep their own code and configuration when you update the skill.
-
-</details>
 
 <!-- Edit README.md and copy it to README.en.md to keep both URLs in sync. -->

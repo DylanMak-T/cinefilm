@@ -2,14 +2,10 @@
 
 # After the Squall · 《潮汐以後》
 
-[English](#user-content-cinefilm-en)　·　[简体中文](#user-content-cinefilm-zh)
+<details>
+<summary><strong>English ⇄ 简体中文</strong></summary>
 
-<details name="cinefilm-language">
-<summary><strong>简体中文</strong>　·　镜头拆解</summary>
-
-<div id="cinefilm-zh" align="center">
-
-[English](#user-content-cinefilm-en)　·　**简体中文**
+<div align="center">
 
 **暴雨過後，一座荒廢多年嘅燈塔突然重新亮起。**
 
@@ -92,16 +88,15 @@ $cinefilm 继续 films/after-the-squall，按 brief.md 的计划拍一条新片�
 第 5 秒左右点灯，扫光离开后保持灯芯亮着。先给我看预览和点灯前后的连续帧。
 ```
 
-这里提供剧照和分镜。新建命令只生成工程、帧范围和检查时刻。静态素材、实际相机关键帧、浪花与扫光逻辑仍需为新片制作。手动操作可参考[本地制作指南](../../docs/local-workflow.md#user-content-cinefilm-zh)。
+这里提供剧照和分镜。新建命令只生成工程、帧范围和检查时刻。静态素材、实际相机关键帧、浪花与扫光逻辑仍需为新片制作。手动操作可参考[本地制作指南](../../docs/local-workflow.md#新建工程)。
+
+---
+
+**English**
 
 </details>
 
-<details name="cinefilm-language" open>
-<summary><strong>English</strong>　·　Shot breakdown</summary>
-
-<div id="cinefilm-en" align="center">
-
-**English**　·　[简体中文](#user-content-cinefilm-zh)
+<div align="center">
 
 **A storm has just passed. A lighthouse abandoned for years suddenly lights up again.**
 
@@ -187,7 +182,5 @@ and adjacent frames around the moment the lamp turns on.
 ```
 
 The starter creates the project, frame range, and review points. Your new take still needs artwork, camera keyframes, and code for the spray and sweeping light. See the [local production guide](../../docs/local-workflow.md) for manual control.
-
-</details>
 
 <!-- Edit README.md and copy it to README.en.md to keep both URLs in sync. -->
