@@ -1,0 +1,11 @@
+{
+  "width": 1920, "height": 1080, "fps": 30, "frames": 360,
+  "quality": "standard",
+  "time_samples": 4, "supersampling": 1,
+  "bloom": 0.065, "grain": 0.0018, "vignette": 0.08, "exposure": 1.0,
+  "layers": [
+    {"id":"distance", "file":"layers/distance.png", "z":180, "rect":[-0.10,-0.10,1.20,1.20], "unlit":true},
+    {"id":"subject", "file":"layers/subject.png", "z":22, "rect":[0.18,0.15,0.64,0.76]},
+    {"id":"near", "file":"layers/near.png", "z":3.8, "rect":[-0.18,-0.08,0.52,1.18]}
+  ]
+}

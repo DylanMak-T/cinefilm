@@ -1,0 +1,4 @@
+interface:
+  display_name: "一句话电影短片"
+  short_description: "从一句创意出发，研究场景、设计长镜头或分镜、试拍审片并交付可复拍短片"
+  default_prompt: "用 $cinefilm 制作一支清晨渡轮驶离雾港、灯塔从薄雾中显现的电影短片。"
