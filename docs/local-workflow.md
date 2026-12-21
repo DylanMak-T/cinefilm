@@ -1,4 +1,4 @@
-[← 返回 Cinefilm](../README.md)　/　手动操作
+[← 返回 Cinefilm](../README.md)　/　手动操作　·　**简体中文** · [English](local-workflow.en.md)
 
 # 从新建工程到复拍
 
@@ -110,7 +110,19 @@ python3 film.py preview
 
 ## 多镜头与声音
 
-新建时传入[包含多镜的分镜计划](../references/directing.md#拍攝計劃)，每个镜号会有自己的 `shots/<镜号>/film.py`。分别出片后，回到含 `plan.json` 的影片根目录。下面假设计划里恰好有 `bay`、`lamp` 两个镜头，每个都已生成第一版预览和正式版。
+新建时给 `new_film.py` 加上 `--plan path/to/plan.json`，传入[多镜头分镜计划](../references/directing.md#拍攝計劃)。每镜填写独立的 `id`、动作 `action` 和机位 `camera`。`end` 从全片开头累计计时，可选的 `review_seconds` 则从该镜头开头计时。下面的两镜示例共 8 秒。
+
+```json
+{
+  "world": "黄昏的海湾，一只红色浮标漂在尚未亮灯的灯塔下方。",
+  "shots": [
+    {"id": "bay", "end": 4, "action": "浮标随涌浪升起。", "camera": "贴近水面向右横移。"},
+    {"id": "lamp", "end": 8, "action": "塔灯亮起。", "camera": "固定机位对准透镜。", "review_seconds": [0.5, 1.5]}
+  ]
+}
+```
+
+每个镜号会有自己的 `shots/<镜号>/film.py`。逐镜准备素材并分别输出预览和正式版，回到含 `plan.json` 的影片根目录。如果两镜的首版编号都是 `preview-01` 和 `final-01`，就可以按下列命令合片。
 
 ```sh
 python3 assemble.py preview bay=preview-01 lamp=preview-01

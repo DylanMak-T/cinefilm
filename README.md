@@ -2,13 +2,19 @@
 
 # Cinefilm · 一句话电影短片
 
+**简体中文** · [English](README.en.md)
+
 **给 Codex 一句场景描述，得到一支短片和一份能改机位、调光、重新渲染的工程。**
 
-`Codex Skill`　`Python 3.9+`　`C++20`　`Apple Metal`　`FFmpeg`
+[![Codex Skill](https://img.shields.io/badge/Codex-Skill-72A822?style=plastic)](SKILL.md "查看 Skill 使用说明")
+[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-007EC6?style=plastic)](https://www.python.org/downloads/macos/ "下载 macOS 版 Python")
+[![C++20](https://img.shields.io/badge/C%2B%2B-20-1B76AB?style=plastic)](assets/starter/src/ "查看 C++ 渲染器源码")
+[![Apple Metal](https://img.shields.io/badge/Apple-Metal-7263BC?style=plastic)](assets/starter/shaders/ "查看 Metal 着色器")
+[![FFmpeg H.264](https://img.shields.io/badge/FFmpeg-H.264-19B98E?style=plastic)](https://ffmpeg.org/download.html "下载 FFmpeg")
 
 [快速开始](#快速开始) · [提示词示例](#提示词示例) · [灯塔案例](#灯塔案例) · [工作原理](#工作原理) · [本地复拍](#本地复拍) · [常见问题](#常见问题)
 
-![《潮汐以後》第 11 秒，废弃灯塔亮起，暖光向左穿过蓝灰色的海雾](examples/after-the-squall/after-the-squall.jpg)
+https://github.com/user-attachments/assets/6b4e2e09-4232-4b09-83b5-6705cc2fe178
 
 **《潮汐以後》** · After the Squall　/　12 秒　/　一个连续镜头　/　1920 × 1080　/　30 fps
 
@@ -179,7 +185,7 @@ python3 film.py final
 
 **能直接复现《潮汐以後》吗？**
 
-仓库附有成片剧照、分镜计划和制作拆解。影片的原始分层素材和专用海浪、灯光代码留在原工程。用同一句话开拍会得到新的版本。要复拍自己的作品，请保留整份工程及素材。
+可以在页首观看完整短片，或用[分镜计划](examples/after-the-squall/plan.json)开始试拍。影片的原始分层素材和专用海浪、灯光代码留在原工程。用同一句话开拍会得到新的版本。要复拍自己的作品，请保留整份工程及素材。
 
 **为什么新建工程后提示 `Missing assets`？**
 

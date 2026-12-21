@@ -1,4 +1,4 @@
-[← 返回 Cinefilm](../../README.md)　/　镜头拆解
+[← 返回 Cinefilm](../../README.md)　/　镜头拆解　·　**简体中文** · [English](README.en.md)
 
 # 《潮汐以後》 · After the Squall
 

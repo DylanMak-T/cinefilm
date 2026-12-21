@@ -1,0 +1,13 @@
+{
+  "world": "The storm has just passed. In the blue-gray twilight, an abandoned lighthouse and a keeper's cottage with a collapsed roof stand on an isolated rock to the right. A mooring bollard and chain sit in the foreground. Low mist drifts right. The cottage stays dark throughout.",
+  "shots": [
+    {
+      "id": "watch",
+      "end": 12,
+      "action": "Start with a clear view of the unlit lantern room. Around five seconds in, a warm beam cuts through the mist, sweeps toward the viewer, and turns out to sea on the left. The lamp stays on.",
+      "camera": "One continuous shot with a 43 mm lens. Move slowly forward and right from behind the near rocks, rising slightly. Let the foreground clear the lower left corner to reveal the reflection. Keep the full tower top in frame.",
+      "risk": "Check the thin railings, lamp alignment, and the waterline against the rocks. As the beam turns away, the highlights on the water should fade while the lamp stays lit.",
+      "review_seconds": [1.6, 3.1, 4.9, 5.03, 5.1, 5.26, 5.5, 6, 7.85, 8.24, 8.48, 9.8]
+    }
+  ]
+}
